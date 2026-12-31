@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<title>Tanqueamos</title>
+<meta name="description" content="Mira dónde hay gasolina en Quito y todo el Ecuador. Avisos de la gente, gratis.">
+<meta property="og:title" content="Tanqueamos: ¿dónde hay gasolina?"><meta property="og:description" content="Mira qué gasolineras tienen y llega con Waze. Gratis, sin instalar.">
+<link rel="manifest" href="app.webmanifest"><link rel="apple-touch-icon" href="icono-180.png"><link rel="icon" href="icono-192.png">
+<meta name="theme-color" content="#2438d6"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Tanqueamos">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito+Sans:wght@400;600;700;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f3ead9,#171a33);--card:light-dark(#fff,#22264a);--ink:light-dark(#17193a,#f4f2ff);--soft:light-dark(#5a5c78,#b9bbdb);--line:light-dark(#dcdbe8,#3b4070);--tint:light-dark(#eef0ff,#2d3261);--brand:light-dark(#2438d6,#5c70ff);--pink:#ff3d81;
+--h:light-dark(#0b8a4b,#17a35d);--f:#ffc21a;--n:light-dark(#d92b2b,#e84545);--x:light-dark(#5b5d70,#73769a);--q:light-dark(#8d8fa3,#5d6084)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:600 16px/1.4 'Nunito Sans',system-ui,sans-serif;overflow:hidden}
+h1,h2,h3,.big{font-family:'Baloo 2','Nunito Sans',sans-serif;font-weight:800;line-height:1.05;margin:0}
+p{margin:0}button,input,a.btn{font:inherit;color:inherit}button{cursor:pointer;border:0;background:none}
+:focus-visible{outline:3px solid var(--pink);outline-offset:2px}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:8px 16px;border-radius:16px;background:var(--tint);font-weight:800;text-decoration:none;text-align:center}
+.btn.main{background:var(--brand);color:#fff}
+svg.i{width:24px;height:24px;flex:none;fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.sh{background:var(--h);color:#fff}.sf{background:var(--f);color:#2b1d00}.sn{background:var(--n);color:#fff}.sx{background:var(--x);color:#fff}.sd{background:light-dark(#0b78b8,#1f8fd1);color:#fff}.sv{background:light-dark(#6a3fd0,#8560e8);color:#fff}.sq{background:var(--q);color:#fff}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="masc" viewBox="0 0 120 120"><ellipse cx="60" cy="113" rx="36" ry="5" fill="#0b0d2a" opacity=".22"/>
+<path d="M82 76c18 2 26-8 24-24" fill="none" stroke="#17193a" stroke-width="6" stroke-linecap="round"/>
+<path d="M36 72c-12 0-17 7-14 15 2 5 8 4 13 1" fill="none" stroke="#17193a" stroke-width="6" stroke-linecap="round"/>
+<g transform="translate(206 0) scale(-1 1)"><path d="M95 30h12c5 0 7 3 7 7v8c0 4-3 7-7 7h-3l-2 9h-8l2-10-2-3z" fill="#ffc21a"/><rect x="82" y="32" width="16" height="7" rx="3" fill="#fff" stroke="#17193a" stroke-width="2"/></g>
+<rect x="40" y="100" width="14" height="13" rx="6" fill="#17193a"/><rect x="64" y="100" width="14" height="13" rx="6" fill="#17193a"/>
+<path d="M44 14h30a10 10 0 0 1 10 10v72a8 8 0 0 1-8 8H42a8 8 0 0 1-8-8V24a10 10 0 0 1 10-10z" fill="#ff3d81"/><path d="M75 14a10 10 0 0 1 9 10v72a8 8 0 0 1-8 8h-5c4-1 5-4 5-8V24c0-4 0-7-1-10z" fill="#d81f63"/>
+<path d="M50 14c0-9 18-9 18 0z" fill="#ffc21a"/>
+<rect x="39" y="24" width="34" height="38" rx="10" fill="#fff"/>
+<circle cx="48" cy="39" r="5" fill="#17193a"/><circle cx="64" cy="39" r="5" fill="#17193a"/><circle cx="49.700" cy="37.300" r="1.700" fill="#fff"/><circle cx="65.700" cy="37.300" r="1.700" fill="#fff"/>
+<path d="M48 48c2 9 14 9 16 0z" fill="#17193a"/><path d="M52 53c2-2 6-2 8 0-2 2-6 2-8 0z" fill="#ff3d81"/>
+<circle cx="43.500" cy="47" r="2.600" fill="#ffa9c6"/><circle cx="68.500" cy="47" r="2.600" fill="#ffa9c6"/>
+<path d="M55 70c6 7 8 10 8 15a8 8 0 0 1-16 0c0-5 2-8 8-15z" fill="#ffc21a"/></symbol>
+<symbol id="ih" viewBox="0 0 24 24"><path d="m4 13 5.5 5.5L20 7"/></symbol>
+<symbol id="if" viewBox="0 0 24 24"><path d="M3 16v-4l2.5-5h13L21 12v4zM3 12h18M6 16v3M18 16v3"/></symbol>
+<symbol id="in" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+<symbol id="ix" viewBox="0 0 24 24"><path d="M5 11h14v9H5zM8 11V8a4 4 0 0 1 8 0v3"/></symbol>
+<symbol id="iq" viewBox="0 0 24 24"><path d="M8.5 9a3.5 3.5 0 1 1 5 3.2c-1 .6-1.5 1.2-1.5 2.3M12 19v.1"/></symbol>
+<symbol id="id" viewBox="0 0 24 24"><path d="M12 3v10M8 9.500l4 4 4-4M4 16v4h16v-4"/></symbol>
+<symbol id="iv" viewBox="0 0 24 24"><path d="M2 7h12v9H2zM14 10h4l4 3v3h-8M6 16v3M18 16v3"/></symbol>
+<symbol id="il" viewBox="0 0 24 24"><path d="M8 6h13M8 12h13M8 18h13M3 6h.1M3 12h.1M3 18h.1"/></symbol>
+<symbol id="ip" viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.500C5 14.800 12 21 12 21zM12 10h.1"/></symbol>
+<symbol id="ia" viewBox="0 0 24 24"><path d="M4 10v4h3l9 5V5l-9 5zM20 9v6"/></symbol>
+<symbol id="is" viewBox="0 0 24 24"><path d="m12 3 2.700 5.700 6.300.9-4.500 4.400 1 6.200L12 17.300 6.500 20.200l1-6.200L3 9.600l6.300-.9z"/></symbol>
+</defs></svg>
+
+<style>
+#map{position:fixed;inset:0;touch-action:none;overflow:hidden;cursor:grab;background:light-dark(#a9dcef,#10152e)}
+#map>svg{position:absolute;inset:0;width:100%;height:100%}
+#map text{font:800 calc(14px/var(--k)) 'Nunito Sans',sans-serif;fill:light-dark(#3d3a58,#d3d5f2);text-anchor:middle;paint-order:stroke;stroke:light-dark(#fbf5ea,#20254a);stroke-width:calc(4px/var(--k))}
+#map .ln{fill:none;vector-effect:non-scaling-stroke;stroke-linejoin:round;stroke-linecap:round}
+.l1,.l2,.l3,.near{display:none}[data-z=far] .l1,[data-z=mid] .l2,[data-z=near] .l3,[data-z=near] .near{display:inline}#art[data-t] .l3,#art[data-t] .l2,#art[data-t] .near{display:none}
+.cl{position:absolute;left:0;top:0;width:44px;height:44px;margin:-22px;border-radius:50%;border:3px solid #fff;padding:0;font:800 19px/1 'Baloo 2',sans-serif;box-shadow:0 3px 0 #0003}
+.pin{position:absolute;left:0;top:0;width:46px;height:46px;margin:-52px 0 0 -23px;border-radius:50% 50% 50% 8px;border:3px solid #fff;display:grid;place-items:center;padding:0;box-shadow:0 3px 0 #0003;will-change:transform}
+.pin svg{width:22px;height:22px}.pin.old{opacity:.62}
+.pin.best{width:58px;height:58px;margin:-66px 0 0 -29px;z-index:3;border-color:var(--pink);border-width:4px}
+#me{position:absolute;left:0;top:0;width:26px;height:26px;margin:-13px;border-radius:50%;background:var(--brand);border:5px solid #fff;box-shadow:0 0 0 10px #3f57ff44;pointer-events:none;z-index:2}
+#top{position:fixed;top:12px;left:12px;right:12px;max-width:520px;margin:auto;display:grid;gap:8px;pointer-events:none}
+#top>*{pointer-events:auto}
+#where{display:flex;align-items:center;gap:8px;background:var(--card);border-radius:18px;padding:6px 14px 6px 8px;min-height:52px;box-shadow:0 3px 0 #0002;text-align:left;width:100%}
+#where svg.q{width:44px;height:38px}#where b{font:800 21px/1 'Baloo 2',sans-serif}#where span{margin-left:auto;color:var(--soft);font-size:14px;text-align:right}
+#where u{color:var(--brand);font-weight:800}
+.fuels{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;background:var(--card);padding:4px;border-radius:16px;box-shadow:0 3px 0 #0002}
+.fuels button{min-height:44px;border-radius:12px;font-weight:800;font-size:15px;padding:0}
+.fuels [aria-pressed=true]{background:var(--brand);color:#fff}
+.demo{justify-self:center;font-size:13px;background:var(--ink);color:var(--bg);padding:3px 12px;border-radius:99px}
+#zoom{position:fixed;right:12px;top:226px;display:grid;gap:6px}
+#zoom button{width:44px;height:44px;border-radius:14px;background:var(--card);font:800 24px/1 'Baloo 2',sans-serif;box-shadow:0 3px 0 #0002}
+</style>
+<main id="map" aria-label="Mapa de Ecuador con gasolineras"><svg id="art" aria-hidden="true"><g id="g"></g></svg><div id="pins"></div><div id="me"></div></main>
+<div id="top">
+<button id="where"><svg class="q" aria-hidden="true"><use href="#masc"/></svg><b>Tanqueamos</b><span>Mi perfil</span></button>
+<div class="fuels" data-fuels></div>
+<div class="seg donde"><button data-quito aria-pressed="true">Quito</button><button data-open="ciudad">Cambiar ciudad</button></div>
+<div class="ley"><span class="sh">Sí hay</span><span class="sf">Con fila</span><span class="sn">No hay</span></div>
+<div class="demo">Práctica: gasolineras inventadas. Las reales están en la app.</div>
+</div>
+<div id="zoom"><button data-open="guia" aria-label="Cómo se usa">?</button><button data-home aria-label="Volver a mi zona"><svg class="i"><use href="#ip"/></svg></button></div>
+
+<style>
+#dock{position:fixed;left:0;right:0;bottom:0;max-width:544px;margin:auto;padding:0 12px 12px;display:grid;gap:10px}
+#best{display:grid;grid-template-columns:78px minmax(0,1fr) auto;gap:10px;align-items:center;background:var(--card);border-radius:24px;padding:12px 14px 12px 8px;text-align:left;box-shadow:0 4px 0 #0002;width:100%}
+#best .q{width:78px;height:66px}#best h2{font-size:22px}#best p{color:var(--soft);font-size:15px;margin-top:3px}
+.tag{border-radius:12px;padding:7px 10px;font-weight:800;font-size:15px;white-space:nowrap}
+nav{display:grid;grid-template-columns:1fr 1.5fr 1fr;gap:8px;background:var(--card);border-radius:24px;padding:8px;box-shadow:0 4px 0 #0002}
+nav button{display:grid;justify-items:center;align-content:center;min-height:58px;border-radius:18px;font-size:14px;font-weight:800;padding:0}
+nav .go{background:var(--pink);color:#25000f;font:800 23px/1 'Baloo 2',sans-serif;display:flex;align-items:center;justify-content:center;gap:8px}
+@keyframes hop{50%{transform:translateY(-5px)}}#best .q{animation:hop 1.6s ease-in-out infinite}
+</style>
+<div id="dock"><button id="best"></button><a id="ir" class="btn main go2" target="_blank" hidden>Ir con Waze</a>
+<nav><button class="bus" data-open="list"><svg class="i"><use href="#il"/></svg><span>Buscar<small>dónde hay</small></span></button><button class="go" data-open="report"><svg class="i"><use href="#ia"/></svg><span>Avisar<small>si hay o no</small></span></button></nav></div>
+
+<style>
+dialog{color:var(--ink);background:var(--card);border:0;border-radius:28px 28px 0 0;width:100%;max-width:544px;margin:auto auto 0;padding:22px 18px 20px;max-height:86%;overflow:auto;overscroll-behavior:contain}
+dialog::backdrop{background:#0b0d2688}
+dialog[open]{animation:up .22s ease-out}@keyframes up{from{transform:translateY(60px)}}
+#body{display:grid;gap:14px}#body h2{font-size:28px;padding-right:48px}#body>p,.mut{color:var(--soft)}
+#close{position:absolute;right:14px;top:14px;width:44px;height:44px;border-radius:50%;background:var(--tint);display:grid;place-items:center;padding:0}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.tiles button{min-height:112px;border-radius:22px;font:800 23px/1.05 'Baloo 2',sans-serif;display:grid;place-items:center;align-content:center;gap:6px;padding:8px;box-shadow:inset 0 -5px 0 #0002}
+.tiles button:active{transform:scale(.96)}.tiles svg{width:38px;height:38px}
+#body>p.duda{color:#2b1d00}#body>p.of{color:var(--brand)}.pc,#body>p.pc{color:light-dark(#8a4b00,#ffc875);font-weight:800}.duda{background:var(--f);color:#2b1d00;border-radius:14px;padding:10px 14px}.pin.np,.cl.np{border-style:dashed;border-color:var(--ink);opacity:.85}.of{display:inline-flex;align-items:center;gap:4px;color:var(--brand);font-weight:800}.of svg{width:16px;height:16px}.seg.t3{grid-template-columns:repeat(3,minmax(0,1fr))}.seg button{font-size:15px;padding:0 4px}.tiles.six button{min-height:92px;font-size:21px}.tiles.six svg{width:32px;height:32px}.work{border-radius:20px;background:var(--tint);padding:14px;display:grid;gap:10px}.mf{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}.lg #body,.lg #dock{zoom:1.14}.mf button{line-height:1.1;min-height:46px;border-radius:14px;border:2px solid var(--line);font-weight:800;font-size:15px;padding:0}.mf [aria-pressed=true]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.row{display:flex;gap:8px;flex-wrap:wrap}.row>*{flex:1 1 130px}
+.chips{display:grid;gap:6px}.chips button{min-height:46px;border-radius:14px;background:var(--tint);padding:6px 14px;text-align:left;display:flex;justify-content:space-between;gap:10px;align-items:center;font-weight:700}
+.chips [aria-pressed=true]{outline:3px solid var(--brand)}
+.st{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:12px;align-items:center;text-align:left;padding:10px 0;border-bottom:1px solid var(--line);width:100%}
+.st i{width:44px;height:44px;border-radius:14px;display:grid;place-items:center}.st b{display:block;font-weight:800}.st small{font-size:14px;color:var(--soft)}
+input{width:100%;min-height:50px;border-radius:16px;border:2px solid var(--line);background:var(--bg);padding:0 16px;font-size:17px}
+.four{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}.four div{border-radius:14px;padding:9px 2px;text-align:center;font-size:14px;font-weight:800;line-height:1.2}.four span{display:block;font-size:13px;font-weight:700}
+.hero{background:light-dark(#dfe3ff,#2d3261);border-radius:24px;display:grid;justify-items:center;text-align:center;padding:16px;gap:4px}.hero svg{width:150px;height:125px}
+.bar{height:14px;border-radius:9px;background:var(--tint);overflow:hidden}.bar i{display:block;height:100%;background:var(--pink);border-radius:9px}
+.pv{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 10px;width:100%;text-align:left;padding:11px 0;border-bottom:1px solid var(--line)}.pv .bar{grid-column:1/-1;height:10px}.pv .bar i{background:var(--h)}.seg{display:grid;grid-template-columns:1fr 1fr;gap:4px;padding:4px;border-radius:16px;background:var(--tint)}.seg button{min-height:44px;border-radius:12px;font-weight:800}.seg [aria-pressed=true]{background:var(--ink);color:var(--card)}
+.go2{font:800 21px/1 'Baloo 2',sans-serif;min-height:54px}#ir{box-shadow:0 4px 0 #0002}#ir[hidden]{display:none}.dir{display:flex;gap:6px;color:var(--ink)!important;font-weight:800}.dir svg{color:var(--pink)}
+.ley{display:flex;gap:6px;justify-content:center;pointer-events:none}.ley span{border-radius:99px;padding:3px 12px;font-size:14px;font-weight:800;border:2px solid #fff}#top .demo{position:fixed;top:auto;left:12px;bottom:var(--dk,230px);background:none;color:light-dark(#3d3a58,#d3d5f2);font-size:13px;padding:0;text-shadow:0 0 3px var(--bg),0 0 3px var(--bg)}#dock nav{grid-template-columns:1fr 1fr}#dock nav .bus{background:var(--brand);color:#fff}#dock nav button{min-height:68px;display:flex;align-items:center;justify-content:center;gap:8px;font:800 22px/1 'Baloo 2',sans-serif}.guia{margin:0;padding:0;list-style:none;counter-reset:p;display:grid;gap:12px}.guia li{counter-increment:p;position:relative;padding-left:52px;min-height:42px;color:var(--soft)}.guia li b{display:block;color:var(--ink);font-size:18px;line-height:1.2}.guia li::before{content:counter(p);position:absolute;left:0;top:0;width:40px;height:40px;border-radius:50%;background:var(--pink);color:#25000f;display:grid;place-items:center;font:800 22px/1 'Baloo 2',sans-serif}.cols{display:grid;grid-template-columns:1fr 1fr;gap:6px}.cols span{border-radius:12px;padding:9px 10px;font-size:15px;font-weight:800}.nm{position:absolute;top:100%;left:50%;transform:translateX(-50%);width:max-content;max-width:120px;font:800 13px/1.1 'Nunito Sans',sans-serif;color:var(--ink);background:var(--card);border-radius:7px;padding:2px 6px;pointer-events:none;text-align:center}.cl{display:grid;place-items:center}.cl span{display:grid}
+#dock nav span{display:grid;text-align:left}#dock nav small{font:700 14px/1.1 'Nunito Sans',sans-serif}.dos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.go3{min-height:76px;font:800 26px/1 'Baloo 2',sans-serif}.paso{color:var(--brand)!important;font-weight:800}.fila{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;align-items:center;border-bottom:1px solid var(--line)}.fila .st{border:0;grid-template-columns:44px minmax(0,1fr)}.st small{display:block}.st .es{color:var(--ink);font-weight:700}.wzb{background:var(--brand);color:#fff;border-radius:14px;min-height:52px;min-width:70px;display:grid;place-items:center;font-weight:800;text-decoration:none}.ej{display:grid;grid-template-columns:112px minmax(0,1fr);gap:12px;align-items:center}.ej p b{display:block;color:var(--ink)}.ej p{color:var(--soft)}.ejb{border-radius:14px;min-height:52px;display:flex;align-items:center;justify-content:center;gap:5px;font:800 18px/1 'Baloo 2',sans-serif;background:var(--brand);color:#fff}.ejb.go{background:var(--pink);color:#25000f}.ejb svg{width:20px;height:20px}
+.ban{border-radius:20px;padding:14px 16px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:2px 12px;align-items:center}.ban svg{width:38px;height:38px;grid-row:1/3}.ban b{font:800 25px/1.05 'Baloo 2',sans-serif}details summary{min-height:48px;display:grid;place-items:center;font-weight:800;color:var(--brand);cursor:pointer;list-style:none}details>div{display:grid;gap:10px}.tiles .an{grid-column:1/-1}.tiles.mini button{justify-content:center;min-height:58px;font-size:18px;grid-auto-flow:column}.tiles.mini svg{width:24px;height:24px}
+.donde{background:var(--card)!important;box-shadow:0 3px 0 #0002}.donde [aria-pressed=true]{background:var(--pink)!important;color:#25000f!important}.lq{display:none}[data-z=quito] .lq,[data-z=quito] .l2,[data-z=quito] .near{display:inline}[data-z=quito] .l2q,#art[data-t] .lq{display:none!important}.mudo{background:none;border:0;box-shadow:none;width:36px;height:36px;margin:-18px;border-radius:50%;opacity:1!important}.mudo::after{content:'';width:var(--d,13px);height:var(--d,13px);border-radius:50%;background:light-dark(#6c7090,#a6aace);border:2px solid #fff;box-shadow:0 1px 2px #0004}.mudo svg{display:none}
+.cl.mudo{display:grid;place-items:center;font-size:0;--d:19px}
+.rk{display:grid;grid-template-columns:112px minmax(0,1fr) 34px;gap:8px;align-items:center;font-size:15px;padding:5px 0}.rk .bar i{background:var(--brand)}.rk.me .bar i{background:var(--pink)}
+.cf{position:absolute;top:30%;left:50%;width:10px;height:14px;border-radius:3px;animation:cf .9s ease-out forwards;pointer-events:none}@keyframes cf{to{transform:translate(var(--a),var(--b)) rotate(400deg);opacity:0}}
+@media(max-height:660px){.ley{display:none}#zoom{top:192px;grid-auto-flow:column}#best{padding:8px 12px 8px 6px}#best .q{width:54px;height:50px}#best{grid-template-columns:54px minmax(0,1fr) auto}#best h2{font-size:19px}.go2#ir{min-height:46px;font-size:18px}#dock{gap:7px}#dock nav button{min-height:58px}}
+</style>
+<dialog id="dlg" aria-labelledby="ttl"><button id="close" aria-label="Cerrar"><svg class="i"><use href="#in"/></svg></button><div id="body"></div></dialog>
+
+<script>window.TQ_REAL=true</script><script src="geo.js"></script>
+<script>
+{
+const $=s=>document.querySelector(s),ic=n=>`<svg class="i" aria-hidden="true"><use href="#i${n}"/></svg>`,bird='<svg class="q" aria-hidden="true"><use href="#masc"/></svg>';
+const FU={E:'Extra',S:'Súper',C:'Ecopaís',D:'Diésel'},ST={h:'Sí hay',f:'Hay con fila',n:'No hay',x:'Cerrada',d:'Descargando',v:'Ya viene',q:'Sin avisos'};
+const oficial=()=>`<span class="of">${ic('h')}Avisa la gasolinera</span>`;
+const seg=r=>r.o||r.c,estadoAviso=r=>r.s=='q'?'':r.o?oficial():seg(r)?`<span class="of">${ic('h')}Confirmado por ${r.k} personas</span>`:'<span class="pc">Por confirmar: lo dice 1 persona</span>';
+const lab=r=>r.s=='n'&&r.m?r.m:r.s=='v'&&r.e>Date.now()?`Ya viene, en unos ${Math.max(5,Math.round((r.e-Date.now())/3e5)*5)} min`:ST[r.s];
+const OLD=90; // minutos: un aviso vence después de esto
+// Coordenadas aproximadas de lugares reales; las gasolineras y sus avisos son de ejemplo
+const Q={'Carcelén':[-.09,-78.47],'El Condado':[-.103,-78.492],'Cotocollao':[-.12,-78.499],'El Inca':[-.153,-78.47],'La Carolina':[-.183,-78.485],'La Mariscal':[-.203,-78.492],'La Floresta':[-.211,-78.479],'Centro Histórico':[-.22,-78.513],'Villaflora':[-.243,-78.52],'Solanda':[-.268,-78.54],'Quitumbe':[-.296,-78.555],'Guamaní':[-.33,-78.553],'Calderón':[-.098,-78.423],'Cumbayá':[-.2,-78.43],'Tumbaco':[-.212,-78.4],'Conocoto':[-.293,-78.48],'San Rafael':[-.302,-78.455]};
+const GQ={'Guayaquil Centro':[-2.193,-79.887],'Urdesa':[-2.168,-79.91],'Alborada':[-2.137,-79.902],'Los Ceibos':[-2.17,-79.945],'Guasmo':[-2.262,-79.888],'Pascuales':[-2.067,-79.932],'Samborondón':[-2.13,-79.865],'Durán':[-2.175,-79.828]};
+const CU={'Cuenca Centro':[-2.897,-79.005],'El Ejido':[-2.911,-79.012],'Totoracocha':[-2.893,-78.978],'Ricaurte':[-2.863,-78.957]};
+// provincia: ciudad, lat, lon, gasolineras (3 = norte, centro y sur)
+const CI=`Carchi|Tulcán|.812|-77.717|2;Imbabura|Ibarra|.35|-78.12|3;Imbabura|Otavalo|.234|-78.262|2;Esmeraldas|Esmeraldas|.955|-79.655|2;Esmeraldas|Atacames|.866|-79.845|1;Santo Domingo|Santo Domingo|-.253|-79.175|3;Manabí|Portoviejo|-1.055|-80.453|3;Manabí|Manta|-.962|-80.712|2;Manabí|Chone|-.698|-80.094|1;Cotopaxi|Latacunga|-.934|-78.615|3;Tungurahua|Ambato|-1.249|-78.617|3;Tungurahua|Baños|-1.396|-78.423|1;Chimborazo|Riobamba|-1.671|-78.648|3;Bolívar|Guaranda|-1.593|-79.001|1;Los Ríos|Babahoyo|-1.802|-79.534|2;Los Ríos|Quevedo|-1.029|-79.464|3;Guayas|Milagro|-2.134|-79.594|2;Santa Elena|Santa Elena|-2.227|-80.859|2;Santa Elena|Salinas|-2.217|-80.95|1;El Oro|Machala|-3.259|-79.955|3;El Oro|Huaquillas|-3.476|-80.231|1;Loja|Loja|-3.993|-79.204|3;Zamora Chinchipe|Zamora|-4.069|-78.954|1;Cañar|Azogues|-2.739|-78.847|2;Morona Santiago|Macas|-2.309|-78.118|2;Pastaza|Puyo|-1.487|-78.003|2;Napo|Tena|-.994|-77.813|2;Orellana|El Coca|-.463|-76.987|2;Sucumbíos|Nueva Loja|.085|-76.889|2;Galápagos|Puerto Ayora|-.743|-90.313|1;Galápagos|San Cristóbal|-.902|-89.61|1`.split(';').map(l=>l.split('|')).map(([p,c,a,o,n])=>({p,c,la:+a,lo:+o,n:+n}));
+const SEC={},PR={},CT={};const reg=(o,p,c)=>{for(const n in o){SEC[n]=o[n];PR[n]=p;CT[n]=c||n}};
+reg(Q,'Pichincha','Quito');reg(GQ,'Guayas','Guayaquil');reg(CU,'Azuay','Cuenca');CI.forEach(c=>reg({[c.c]:[c.la,c.lo]},c.p));
+`Pichincha|Cayambe|.041|-78.145;Pichincha|Machachi|-.51|-78.567;Pichincha|Los Bancos|.022|-78.894;Carchi|San Gabriel|.593|-77.83;Imbabura|Atuntaqui|.332|-78.214;Imbabura|Cotacachi|.3|-78.264;Esmeraldas|Quinindé|.326|-79.478;Esmeraldas|San Lorenzo|1.286|-78.836;Santo Domingo|La Concordia|.006|-79.396;Manabí|El Carmen|-.266|-79.456;Manabí|Pedernales|.072|-80.052;Manabí|Bahía de Caráquez|-.6|-80.424;Manabí|Jipijapa|-1.349|-80.579;Cotopaxi|Salcedo|-1.045|-78.591;Cotopaxi|Pujilí|-.957|-78.696;Cotopaxi|La Maná|-.941|-79.225;Tungurahua|Pelileo|-1.33|-78.543;Chimborazo|Alausí|-2.201|-78.846;Los Ríos|Ventanas|-1.443|-79.46;Los Ríos|Vinces|-1.556|-79.752;Guayas|Daule|-1.861|-79.978;Guayas|Playas|-2.632|-80.388;Guayas|Naranjal|-2.674|-79.618;El Oro|Pasaje|-3.326|-79.807;El Oro|Santa Rosa|-3.449|-79.96;Loja|Catamayo|-3.987|-79.359;Zamora Chinchipe|Yantzaza|-3.831|-78.76;Azuay|Gualaceo|-2.893|-78.779;Azuay|Paute|-2.778|-78.761;Cañar|La Troncal|-2.423|-79.34;Morona Santiago|Sucúa|-2.46|-78.171;Morona Santiago|Gualaquiza|-3.4|-78.577;Napo|Archidona|-.908|-77.808;Orellana|Joya de los Sachas|-.303|-76.857;Sucumbíos|Shushufindi|-.187|-76.646`.split(';').forEach(l=>{const[p,c,a,o]=l.split('|');reg({[c]:[+a,+o]},p)});
+const CEN={Quito:[-.2,-78.49],Guayaquil:[-2.17,-79.9],Cuenca:[-2.9,-79]},cen=c=>CEN[c]||SEC[c]||CEN.Quito,PROV=[...new Set(Object.values(PR))].sort((a,b)=>a.localeCompare(b,'es')),ciudades=p=>[...new Set(Object.keys(SEC).filter(n=>PR[n]==p).map(n=>CT[n]))];
+const D=[['Carcelén','hhqf','12 40 0 25'],['El Condado','vhnh','18 33 60 20'],['Cotocollao','fhqh','9 14 0 44'],['El Inca','hnqh','6 51 0 30'],['La Carolina','nhqh','4 11 0 27',.004,.006],['La Mariscal','fhnq','15 22 70 0'],['La Floresta','hhqh','8 19 0 35'],['Centro Histórico','xxxx','31 31 31 31'],['Villaflora','dnqh','13 26 0 17'],['Solanda','hfqh','21 38 0 12'],['Quitumbe','fhqh','7 29 0 41'],['Guamaní','nhqf','55 48 0 36'],['Calderón','hhnh','34 20 62 15'],['Cumbayá','fhqh','10 5 0 58'],['Tumbaco','vhqn','24 37 0 46'],['Conocoto','hnqh','16 42 0 28'],['San Rafael','nfqh','39 9 0 23']];
+const PT=['hhqh','nhqf','fhnh','hhhh','dnqh','hfhh','qhqh','hhnf','fhhh','nhhq'],MM=['7 22 41 13','18 9 0 36','26 47 58 11','12 31 24 50','44 16 0 29'];let z=0;
+const ex=(n)=>[PT[(z*7+3)%10],MM[z++%5],n];
+for(const n of[...Object.keys(GQ),...Object.keys(CU)])D.push([n,...ex(n)]);
+for(const c of CI)(c.n==1?['']:c.n==2?[' Centro',' Sur']:[' Norte',' Centro',' Sur']).forEach(x=>D.push([c.c,...ex(c.c+x),x==' Norte'?.017:x==' Sur'?-.017:.002,x==' Norte'?.006:x==' Sur'?.004:-.003]));
+const t0=Date.now(),X=l=>(l+78.585)*5000,Y=l=>(-.07-l)*5000,iso=lo=>lo<-85;
+// Galápagos se dibuja acercada al continente; las distancias usan la posición real
+const PX=([la,lo])=>iso(lo)?[X(lo+8.9),Y(la-4.3)]:[X(lo),Y(la)];
+const REAL=navigator.userAgent.includes('TanqueamosApp')||window.TQ_REAL===true;
+const G=REAL?[]:D.map((d,i)=>{const n=d[0],s=d[1],mm=d[2].split(' '),nm=typeof d[3]=='string'?d[3]:n,a=(typeof d[3]=='string'?d[4]:d[3])??.003,b=(typeof d[3]=='string'?d[5]:d[4])??-.004,[la,lo]=SEC[n],r={};
+ [...'ESCD'].forEach((f,j)=>r[f]={s:s[j],t:t0-(+mm[j]||20)*6e4,k:s[j]=='q'?0:2+(i*5+j*3)%9,c:s[j]!='q'&&(i*3+j)%7>0,...((i*3+j)%7?{}:{k:1}),...('dv'.includes(s[j])?{o:1,e:t0+45*6e4}:{})});const[x,y]=PX([la+a,lo+b]);return{id:i,n:'Estación '+nm,z:nm,c:CT[n],p:PR[n],la:la+a,lo:lo+b,x,y,r}});
+
+if(!REAL)G.forEach((g,i)=>{g.n=g.z='Gasolinera de práctica '+(i+1);for(const f of'ESCD')g.r[f]={s:'q',t:0,k:0}});
+const BY=new Map(G.map(g=>[g.id,g])),at=i=>i==null?undefined:BY.get(+i);
+const KEY=REAL?'tanqueamos-1':'tanqueamos-practica';const i0=v=>v===undefined;let S={fuel:'E',sec:'La Carolina',pts:0,fav:[],rep:{},job:null,cod:'',ciu:'',lg:false,veh:''};
+try{Object.assign(S,JSON.parse(localStorage.getItem(KEY)||'{}'))}catch{}
+if(i0(S.job))S.job=null;if(!SEC[S.sec])S.sec='La Carolina';if(!FU[S.fuel])S.fuel='E';
+for(const k in S.rep){const[i,f]=k.split('-');if(at(i)&&FU[f])at(i).r[f]=S.rep[k]}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch{}};
+
+const dentro=/FBAN|FBAV|Instagram|Line\/|TikTok|musical_ly/.test(navigator.userAgent);let gps=null;const dd=(a,b)=>Math.hypot(a[0]-b[0],a[1]-b[1])*111,aqui=()=>gps&&dd(gps,cen(S.ciu))<45,me=()=>aqui()?gps:cen(S.ciu),km=g=>dd([g.la,g.lo],me()),gd=g=>gps?dd([g.la,g.lo],gps):999,enC=g=>S.ciu=='Quito'?(CT[g.c]||g.c)=='Quito':dd([g.la,g.lo],cen(S.ciu))<18,kt=g=>km(g)<.95?Math.round(km(g)*10)*100+' m':km(g).toFixed(1).replace('.',',')+' km';
+const age=r=>Math.max(0,Math.round((Date.now()-r.t)/6e4)),ago=r=>r.s=='q'?'nadie ha avisado aún':age(r)<1?'recién':age(r)<60?`hace ${age(r)} min`:`hace ${Math.floor(age(r)/60)} h ${age(r)%60} min`;
+const vig=g=>g.r[S.fuel].s!='q'&&age(g.r[S.fuel])<=OLD;
+const near=()=>[...G].sort((a,b)=>km(a)-km(b));
+const best=(not)=>G.filter(g=>g.id!==not&&km(g)<30&&'hf'.includes(g.r[S.fuel].s)&&age(g.r[S.fuel])<=OLD).sort((a,b)=>sc(a)-sc(b))[0];
+const soon=()=>G.filter(g=>'dv'.includes(g.r[S.fuel].s)&&age(g.r[S.fuel])<=OLD&&km(g)<30).sort((a,b)=>km(a)-km(b))[0];
+const pin0=()=>PX(me());
+const sc=g=>km(g)+(g.r[S.fuel].s=='f'?2.5:0)+age(g.r[S.fuel])/40+(seg(g.r[S.fuel])?0:6)+(g.nv?6:0);
+
+// ---- mapa
+const P=a=>'M'+a.map(([la,lo])=>X(lo).toFixed()+' '+Y(la).toFixed()).join('L');
+const city='M560 30C640 40 660 120 640 210 640 330 620 420 600 520 590 640 560 720 500 800 440 880 420 960 330 1060 300 1160 270 1290 220 1330 130 1330 90 1240 70 1130 60 1010 140 930 220 860 260 790 290 700 330 640 370 560 390 440 400 330 390 230 400 130 440 40 560 30Z';
+const roads=[[[-.09,-78.478],[-.13,-78.492],[-.17,-78.488],[-.2,-78.497],[-.218,-78.507],[-.243,-78.522],[-.27,-78.538],[-.3,-78.551],[-.345,-78.557]],[[-.1,-78.498],[-.15,-78.507],[-.2,-78.509],[-.225,-78.526],[-.27,-78.555],[-.31,-78.567]],[[-.085,-78.455],[-.14,-78.455],[-.19,-78.455],[-.23,-78.482],[-.28,-78.515],[-.345,-78.54]],[[-.196,-78.458],[-.2,-78.43],[-.212,-78.39]],[[-.23,-78.482],[-.27,-78.48],[-.302,-78.455],[-.345,-78.445]],[[-.09,-78.478],[-.095,-78.44],[-.098,-78.385]]];
+const TL='<g id="tl"></g>',big=['Guayaquil',-2.19,-79.89,'Cuenca',-2.9,-79,'Quito',-.2,-78.5,'Manta',-.96,-80.71,'Loja',-3.99,-79.2,'Esmeraldas',.96,-79.65,'El Coca',-.46,-76.99,'Macas',-2.31,-78.12];
+const tx=(n,p,c)=>{const[x,y]=PX(p);return`<text class="${c}" x="${x}" y="${y}" dy="${c=='l1'?2.3:1.7}em">${n}</text>`};
+$('#g').innerHTML=`<path d="${GEO.nb}" fill="light-dark(#e7e1d6,#1a1f3d)"/>
+${GEO.pr.map((d,i)=>`<path class="ln" d="${d}" style="fill:${['light-dark(#f8f1e3,#2f3565)','light-dark(#fbe6c8,#353b70)','light-dark(#e6f0d2,#2b3a62)'][i%3]}" stroke="light-dark(#fff,#4b538f)" stroke-width="2"/>`).join('')}
+<rect class="ln" x="-21600" y="19300" width="13200" height="9300" rx="600" fill="none" stroke="light-dark(#5fa9c4,#4b538f)" stroke-width="2" stroke-dasharray="6 6"/><path class="ln" d="${GEO.ga}" style="fill:light-dark(#fbe6c8,#353b70)" stroke="light-dark(#fff,#4b538f)" stroke-width="2"/>
+<text class="l1" x="-15000" y="19300" dy="1.5em">Galápagos</text>
+<path d="${GEO.ur}" fill="light-dark(#ead9c4,#434a85)"/><path class="ln" d="${GEO.ri}" stroke="light-dark(#7cc4de,#3a5a9a)" stroke-width="2.5"/>
+<path class="ln rb" d="${GEO.ro}" stroke="light-dark(#dcae7c,#5a63a5)" stroke-width="var(--rb)"/><path class="ln near" d="${GEO.ro}" stroke="light-dark(#fff,#7f89cf)" stroke-width="5"/>
+<g class="near"><path d="M-260 640-60 400 10 440 95 330 170 440 215 640Z" fill="light-dark(#7fa56c,#2c4850)"/><path d="M95 330 170 440 215 640 120 600Z" fill="light-dark(#68905a,#243d46)"/><path d="M62 372 95 330 128 378 108 396 94 382 78 398Z" fill="#fff"/>
+<ellipse cx="800" cy="190" rx="130" ry="80" fill="light-dark(#f3ead9,#2a2f58)"/><ellipse cx="850" cy="690" rx="190" ry="95" fill="light-dark(#f3ead9,#2a2f58)"/><ellipse cx="600" cy="1150" rx="150" ry="130" fill="light-dark(#f3ead9,#2a2f58)"/>
+<path d="${city}" fill="light-dark(#f8f1e3,#2f3565)"/>
+<rect x="452" y="300" width="34" height="96" rx="14" fill="light-dark(#a5d67b,#2f5a4d)"/><rect x="484" y="535" width="32" height="62" rx="12" fill="light-dark(#a5d67b,#2f5a4d)"/><path d="M590 460c50 0 60 60 50 120s-60 40-58-20-20-90 8-100z" fill="light-dark(#8cc468,#2a5246)"/><circle cx="330" cy="796" r="24" fill="light-dark(#a5d67b,#2f5a4d)"/>
+</g><g class="near">${roads.map(r=>`<path d="${P(r)}" fill="none" stroke="light-dark(#e2b98a,#4b538f)" stroke-width="13" stroke-linejoin="round" stroke-linecap="round"/><path d="${P(r)}" fill="none" stroke="light-dark(#fff,#6a74ba)" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>`).join('')}
+<text x="70" y="310">Pichincha</text></g>${TL}${Object.entries(SEC).map(([n,p])=>tx(n,p,'l3')).join('')}${CI.map(c=>tx(c.c,[c.la,c.lo],'l2')).join('')}${[['Norte',-.13,-78.485],['Centro',-.215,-78.505],['Sur',-.29,-78.55],['Cumbayá',-.2,-78.43],['Calderón',-.095,-78.425],['Los Chillos',-.3,-78.45]].map(([n,a,o])=>tx(n,[a,o],'lq')).join('')}${tx('Quito',[-.2,-78.5],'l2 l2q')+tx('Guayaquil',[-2.19,-79.89],'l2')+tx('Cuenca',[-2.9,-79],'l2')}${big.map((n,i)=>i%3?'':tx(n,[big[i+1],big[i+2]],'l1')).join('')}`;
+// light-dark() en atributos SVG no se interpreta: pasarlo a estilo
+$('#g').querySelectorAll('[fill],[stroke]').forEach(e=>{for(const a of['fill','stroke','stroke-width'])if(e.hasAttribute(a))e.style.setProperty(a,e.getAttribute(a))});
+const map=$('#map');let V={x:0,y:0,k:1},moved=false;
+const say=(st,fs,x)=>{if(REAL)return enviar(st,fs,x);const g=at(cur);undo={g,fs,old:{...g.r},rep:{...S.rep},v:x.o?'job':'report'};
+ for(const f of fs){const p=g.r[f],on=x.o||st=='x'||f==S.fuel,ns=on?st:'q';g.r[f]=S.rep[cur+'-'+f]={s:ns,t:Date.now(),k:ns=='q'?0:p.s==ns?p.k+1:1,c:p.s==ns,...(ns=='q'?{}:x)}}
+ S.pts+=10;save();draw();go('thanks')};
+const wz=g=>`https://waze.com/ul?ll=${g.la},${g.lo}&navigate=yes`,gm=g=>`https://www.google.com/maps/dir/?api=1&destination=${g.la},${g.lo}`;
+const cerca=()=>REAL?[...G].filter(g=>gd(g)<=.5).sort((a,b)=>gd(a)-gd(b)).slice(0,4):near().slice(0,3);
+const SB='https://jueypsqwtazvheenhzdj.supabase.co/rest/v1/',AK='sb_publishable_Hedty36Da5W7mg0e4BkHYA_tedLWFe_';
+let prec=0,net=0,waitT='',errT=['',''],ocup=false,ce='',cs='';
+const api=async(p,b)=>{const c=new AbortController(),t=setTimeout(()=>c.abort(),15000);try{const o=await fetch(SB+p,{method:b?'POST':'GET',headers:{apikey:AK,...(b?{'Content-Type':'application/json'}:{})},body:b&&JSON.stringify(b),signal:c.signal});if(!o.ok)throw Error(o.status);return await o.json()}finally{clearTimeout(t)}};
+const disp=()=>{if(!S.disp){const a=crypto.getRandomValues(new Uint8Array(16));a[6]=a[6]&15|64;a[8]=a[8]&63|128;S.disp=[...a].map((v,i)=>([4,6,8,10].includes(i)?'-':'')+v.toString(16).padStart(2,'0')).join('');save()}return S.disp};
+const E={preciso:['Tu GPS todavía no es exacto','Sal a un lugar abierto, espera unos segundos e intenta otra vez. Así la ubicación queda bien puesta.'],lejos:['Estás un poco lejos','Para avisar tienes que estar a menos de 500 metros de la gasolinera. Así nadie avisa desde su casa.'],espera:['Espera un ratito','Has enviado muchos avisos seguidos. Prueba de nuevo en unos minutos.'],codigo:['Código incorrecto','Revisa el código de tu gasolinera y entra otra vez.'],estacion:['Esta gasolinera ya no está','Alguien la quitó del mapa.'],datos:['No se pudo enviar','Revisa los datos e intenta otra vez.'],red:['Sin conexión','Tu aviso no se envió. Revisa el internet e intenta otra vez.'],gps:['No vemos dónde estás',`Prende la ubicación y dale permiso a Tanqueamos.${dentro?' Estás dentro de otra app: toca los tres puntos y elige Abrir en el navegador.':''} La necesitamos para comprobar que estás en la gasolinera.`]};
+const fallo=k=>{errT=E[k]||E.datos;go('err')},espera=t=>{waitT=t;go('wait')};
+const lugar=()=>Object.keys(SEC).sort((a,b)=>Math.hypot(SEC[a][0]-gps[0],SEC[a][1]-gps[1])-Math.hypot(SEC[b][0]-gps[0],SEC[b][1]-gps[1]))[0];
+const ubic=(max=20000)=>new Promise((ok,no)=>navigator.geolocation?navigator.geolocation.getCurrentPosition(o=>{const p=[o.coords.latitude,o.coords.longitude];const v=gps;gps=p;prec=o.coords.accuracy||0;const n=lugar();if(Math.hypot(SEC[n][0]-p[0],SEC[n][1]-p[1])>1.3){gps=v;return no('fuera')}S.sec=n;S.gpsok=true;save();ok()},()=>no('gps'),{enableHighAccuracy:true,timeout:20000,maximumAge:max}):no('gps'));
+const limpio=t=>String(t??'').replace(/[<>&"'`]/g,' ').trim();
+let caminos=null;const cv=document.createElement('canvas').getContext('2d');
+const prov=(la,lo,c)=>{if(iso(lo))return'Galápagos';caminos??=GEO.pr.map(d=>new Path2D(d));const i=caminos.findIndex(p=>cv.isPointInPath(p,X(lo),Y(la)));return GEO.pn[i]||PR[c]};
+const vacio=()=>Object.fromEntries([...'ESCD'].map(f=>[f,{s:'q',t:0,k:0}]));
+const poner=o=>{let g=at(o.id);if(o.activa===false){if(g){G.splice(G.indexOf(g),1);BY.delete(g.id)}return}
+ const la=+o.lat,lo=+o.lon,n=(limpio(o.nombre)||'Gasolinera').replace(/^Gasolinera$/,'Gasolinera sin nombre'),c=Object.keys(SEC).reduce((a,b)=>Math.hypot(SEC[b][0]-la,SEC[b][1]-lo)<Math.hypot(SEC[a][0]-la,SEC[a][1]-lo)?b:a),[x,y]=PX([la,lo]);
+ if(!g){g={id:+o.id,r:vacio()};G.push(g);BY.set(g.id,g)}Object.assign(g,{n,z:n,la,lo,x,y,c,p:prov(la,lo,c),nv:o.verificada===false,d:limpio(o.direccion),l:['norte','sur','oriente','occidente'].includes(o.lado)?o.lado:'',lv:+o.lado_votos||0})};
+const estar=o=>{const g=at(o.estacion_id),t=Date.parse(o.avisado);if(!g||!ST[o.estado]||!FU[o.combustible])return;const v=o.estado=='q'||Date.now()-t>432e5;g.r[o.combustible]=v?{s:'q',t:0,k:0}:{s:o.estado,t,k:+o.personas||1,...(o.oficial?{o:1}:{}),...(o.confirmado?{c:1}:{}),...(ST[o.duda]?{w:o.duda}:{}),...(o.motivo?{m:limpio(o.motivo)}:{}),...(o.llega_en?{e:Date.parse(o.llega_en)}:{})}};
+const bajar=async(tabla,sel,desde,fn)=>{for(;;){const l=await api(`${tabla}?select=${sel}&order=cambiado.asc&limit=1000${desde?'&cambiado=gt.'+encodeURIComponent(desde):''}`);l.forEach(fn);if(l.length)desde=l[l.length-1].cambiado;if(l.length<1000)return desde}};
+const DK='tanqueamos-datos';
+const guardar=()=>{try{localStorage.setItem(DK,JSON.stringify({ce,l:G.map(g=>[g.id,g.n,g.la,g.lo,!g.nv,g.d,g.l,g.lv])}))}catch{}};
+const sync=async()=>{if(ocup)return;ocup=true;const a=ce,b=cs;try{ce=await bajar('estaciones','id,nombre,lat,lon,direccion,lado,lado_votos,activa,verificada,cambiado',ce,poner);if(ce!=a)guardar();cs=await bajar('estado','estacion_id,combustible,estado,motivo,llega_en,oficial,personas,avisado,cambiado,confirmado,duda',cs,estar);const c=net!==true||a!=ce||b!=cs;net=true;if(c)draw()}catch{if(net!==false){net=false;draw()}}finally{ocup=false}};
+const enviar=async(st,fs,x)=>{const g=at(cur);espera('Enviando tu aviso…');try{if(!x.o)await ubic()}catch(e){return fallo('gps')}
+ if(!x.o&&prec>300)return fallo('preciso');
+ let o;try{o=await api('rpc/avisar',{p_est:g.id,p_comb:fs,p_estado:st,p_disp:disp(),p_lat:x.o?null:gps[0],p_lon:x.o?null:gps[1],p_codigo:x.o?S.cod:null,p_motivo:x.m||null,p_minutos:x.e>Date.now()?Math.max(1,Math.round((x.e-Date.now())/6e4)):null})}catch{return fallo('red')}
+ if(o.error){if(o.error=='codigo'){S.job=null;S.cod='';save()}return fallo(o.error)}
+ undo={g,fs,ids:o.ids,old:{...g.r},v:x.o?'job':'report',st};(o.estado||[]).forEach(estar);
+ S.pts+=10;save();draw();go('thanks');setTimeout(sync,800)};
+const cargar=async()=>{const di=t=>{const e=$('#note');if(e)e.textContent=t},c=$('#adm').value.trim(),bt=$('[data-cargar]');if(!c)return di('Escribe tu código.');bt.disabled=true;
+ try{di('Revisando el código…');let o=await api('rpc/importar_gasolineras',{p_codigo:c,p_disp:disp(),p_lista:[]});if(o.error)return di((E[o.error]||E.datos).join('. '));
+  di('Buscando las gasolineras de todo el Ecuador. Puede tardar un minuto…');
+  const q='[out:json][timeout:90];area["ISO3166-1"="EC"][admin_level=2]->.a;nwr["amenity"="fuel"](area.a);out center tags;';let d;
+  try{const x=await fetch('https://overpass-api.de/api/interpreter',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:'data='+encodeURIComponent(q)});if(!x.ok)throw 0;d=await x.json()}catch{return di('El mapa de gasolineras está ocupado. Espera un minuto y toca otra vez.')}
+  const l=d.elements.map(e=>{const t=e.tags||{},p=e.center||e,m=t.brand||t.operator||'',nm=t.name||m,ca=t['addr:street']||'';return{i:e.type+'/'+e.id,n:nm&&m&&!norm(nm).includes(norm(m))?m+' '+nm:nm,d:ca?ca+(t['addr:housenumber']?' '+t['addr:housenumber']:''):'',a:p.lat,o:p.lon}}).filter(e=>e.a&&e.o).sort((a,b)=>!!b.n-!!a.n);
+  if(l.length<100)return di('Llegaron muy pocas gasolineras. Espera un minuto y toca otra vez.');
+  let n=0;for(let i=0;i<l.length;i+=250){di(`Guardando ${Math.min(i+250,l.length)} de ${l.length}…`);o=await api('rpc/importar_gasolineras',{p_codigo:c,p_disp:disp(),p_lista:l.slice(i,i+250)});if(o.error)return di((E[o.error]||E.datos).join('. '));n+=o.nuevas}
+  await sync();draw();di(`¡Listo! Se agregaron ${n} gasolineras. Ya las ven todos.`)}
+ catch{di('Se cortó el internet. Toca otra vez para seguir.')}finally{bt.disabled=false}};
+const elegir=c=>{S.ciu=c;S.sec=SEC[c]?c:Object.keys(SEC).find(n=>CT[n]==c)||S.sec;save();toco=true;irC();draw();if(S.listo){q='';tab='c';go('list')}else go('gas')};
+const abrirAviso=async()=>{espera('Buscando dónde estás…');try{await ubic()}catch(e){return fallo('gps')}draw();const c=cerca();if(!c.length)return go('add');cur=c[0].id;go('report')};
+// calles reales de OpenStreetMap encima del mapa propio; si no cargan, queda el mapa propio
+const losas=new Map();let tl=0;
+const calles=()=>{clearTimeout(tl);tl=setTimeout(()=>{const a=$('#art'),L=$('#tl');if(V.k<.045){losas.forEach(e=>e.remove());losas.clear();delete a.dataset.t;return}
+ const z=Math.max(8,Math.min(17,Math.round(Math.log2(V.k*5000*360/256)))),n=2**z,lon=x=>x/5000-78.585,lat=y=>-.07-y/5000,tx=l=>Math.floor((l+180)/360*n),ty=l=>Math.floor((1-Math.asinh(Math.tan(l*Math.PI/180))/Math.PI)/2*n),la=t=>Math.atan(Math.sinh(Math.PI*(1-2*t/n)))*180/Math.PI;
+ const w=innerWidth/2/V.k,h0=innerHeight*.45/V.k,h1=innerHeight*.55/V.k,gx=V.x<-9000&&V.y>18500,q=gx?[8.9,-4.3]:[0,0],ok=new Set();
+ for(let i=tx(lon(V.x-w)-q[0]);i<=tx(lon(V.x+w)-q[0]);i++)for(let j=ty(lat(V.y-h0)-q[1]);j<=ty(lat(V.y+h1)-q[1]);j++){const k=z+'/'+i+'/'+j;ok.add(k);if(losas.has(k))continue;const e=document.createElementNS('http://www.w3.org/2000/svg','image'),x=X(i/n*360-180+q[0]),x2=X((i+1)/n*360-180+q[0]),y=Y(la(j)+q[1]),y2=Y(la(j+1)+q[1]);
+  for(const[p,v]of Object.entries({x,y,width:(x2-x)*1.002,height:(y2-y)*1.002,preserveAspectRatio:'none',href:`https://tile.openstreetmap.org/${k}.png`}))e.setAttribute(p,v);e.onload=()=>a.dataset.t=1;e.onerror=()=>{e.remove();losas.delete(k)};L.append(e);losas.set(k,e)}
+ losas.forEach((e,k)=>{if(!ok.has(k)){e.remove();losas.delete(k)}})},220)};
+let toco=false,its=[],lk=0;
+const cluster=()=>{lk=V.k;const b=best(),c=[],R=44/V.k;
+ for(const g of G){if(g===b){c.push({x:g.x,y:g.y,g:[g],b:1});continue}const h=c.find(o=>!o.b&&Math.hypot(o.x-g.x,o.y-g.y)<R);h?h.g.push(g):c.push({x:g.x,y:g.y,g:[g]})}
+ $('#pins').innerHTML=c.map((o,i)=>{const g=o.g[0],r=g.r[S.fuel];if(o.g.length<2)return`<button class="pin s${r.s}${r.s!='q'&&age(r)>OLD?' old':''}${r.s=='q'?' mudo':seg(r)?'':' np'}${o.b?' best':''}" data-g="${g.id}" aria-label="${g.n}: ${lab(r)}">${ic(r.s)}${V.k>.7||o.b?`<span class="nm">${g.n}</span>`:''}</button>`;
+  o.x=o.g.reduce((a,g)=>a+g.x,0)/o.g.length;o.y=o.g.reduce((a,g)=>a+g.y,0)/o.g.length;const y=o.g.filter(hay).length,sq=!y&&!o.g.some(vig);return`<button class="cl s${sq?'q mudo':!y?'n':o.g.some(g=>hay(g)&&g.r[S.fuel].s=='h')?'h':'f'}${y&&!o.g.some(g=>hay(g)&&seg(g.r[S.fuel]))?' np':''}" data-cl="${i}" aria-label="${y} de ${o.g.length} tienen ${FU[S.fuel]}. Acercar"><span>${ic(sq?'q':!y?'n':o.g.some(g=>hay(g)&&g.r[S.fuel].s=='h')?'h':'f')}</span></button>`}).join('');
+ const el=$('#pins').children;its=c.map((o,i)=>Object.assign(o,{el:el[i]}))};
+const hay=g=>'hf'.includes(g.r[S.fuel].s)&&age(g.r[S.fuel])<=OLD;
+const fitK=()=>Math.min(innerWidth/39500,innerHeight*.41/37500);
+const put=()=>{$('#top').style.setProperty('--dk',innerHeight-$('#dock').getBoundingClientRect().top+6+'px');const w=innerWidth/2,h=innerHeight*.45;V.k=Math.min(REAL?14:2.5,Math.max(fitK(),V.k));V.x=Math.min(17000,Math.max(-22000,V.x));V.y=Math.min(28500,Math.max(-7600,V.y));
+ if(!lk||V.k/lk>1.1||V.k/lk<.9)cluster();
+ const tx=w-V.x*V.k,ty=h-V.y*V.k,a=$('#art');$('#g').setAttribute('transform',`translate(${tx} ${ty}) scale(${V.k})`);
+ a.dataset.z=V.k<.045?'far':V.k<.2?'mid':V.k<.5?'quito':'near';a.style.setProperty('--k',V.k);a.style.setProperty('--rb',V.k<.045?1:V.k<.2?2.5:V.k<.5?5:9);
+ for(const o of its){const x=o.x*V.k+tx,y=o.y*V.k+ty,v=x>-60&&y>-60&&x<innerWidth+60&&y<innerHeight+90;o.el.style.display=v?'':'none';if(v)o.el.style.transform=`translate(${x}px,${y}px)`}
+ if(REAL)calles();$('#me').hidden=!gps;
+ const[p,q]=pin0();$('#me').style.transform=`translate(${p*V.k+tx}px,${q*V.k+ty}px)`};
+const ecu=()=>{V={x:-2300,y:10500,k:0};put()};
+const quito=()=>{V={x:480,y:680,k:Math.min(innerWidth*.88/1000,innerHeight*.43/1450)};put()},enQuito=()=>S.ciu=='Quito';
+const fit=l=>{const xs=l.map(g=>g.x),ys=l.map(g=>g.y),a=Math.min(...xs),b=Math.max(...xs),c=Math.min(...ys),d=Math.max(...ys);V={x:(a+b)/2,y:(c+d)/2,k:Math.min(.95,innerWidth*.68/(b-a||1),innerHeight*.34/(d-c||1))};put()};
+const home=()=>{const[x,y]=pin0();V={x,y,k:.92};put()};
+const pt=new Map();
+map.addEventListener('pointerdown',e=>{pt.set(e.pointerId,[e.clientX,e.clientY]);if(pt.size==1)moved=false});
+map.addEventListener('pointermove',e=>{const o=pt.get(e.pointerId);if(!o)return;const n=[e.clientX,e.clientY];
+ if(pt.size==1){if(!moved&&Math.hypot(n[0]-o[0],n[1]-o[1])<7)return;if(!moved){moved=true;map.setPointerCapture(e.pointerId)}V.x-=(n[0]-o[0])/V.k;V.y-=(n[1]-o[1])/V.k}
+ else{moved=true;const q=[...pt].find(([i])=>i!==e.pointerId)[1],d=p=>Math.hypot(p[0]-q[0],p[1]-q[1])||1;V.k*=d(n)/d(o)}
+ pt.set(e.pointerId,n);put()});
+for(const t of['pointerup','pointercancel'])addEventListener(t,e=>pt.delete(e.pointerId));
+map.addEventListener('wheel',e=>{e.preventDefault();V.k*=e.deltaY<0?1.12:.89;put()},{passive:false});
+addEventListener('resize',put);
+
+// ---- pintar
+const fuels=()=>Object.entries(FU).map(([k,n])=>`<button data-fuel="${k}" aria-pressed="${k==S.fuel}">${n}</button>`).join('');
+const loc=()=>true,irC=()=>S.ciu=='Quito'||!S.ciu?quito():(()=>{const[x,y]=PX(cen(S.ciu));V={x,y,k:S.ciu=='Guayaquil'?.33:.5};put()})();
+const draw=()=>{const b=loc()?best():null;$('#top [data-fuels]').innerHTML=fuels();$('[data-quito]').textContent=S.ciu||'Quito';
+ $('#best').innerHTML=b?`${bird}<div><h2>${seg(b.r[S.fuel])?'Anda a':'Puede haber en'} ${b.z}</h2><p>A ${kt(b)}, avisado ${ago(b.r[S.fuel])}. ${seg(b.r[S.fuel])?'Confirmado.':'Falta confirmar.'}</p></div><span class="tag s${b.r[S.fuel].s}">${b.r[S.fuel].s=='h'?'Sí hay':'Con fila'}</span>`:(w=>w?`${bird}<div><h2>Atento a ${w.z}</h2><p>A ${kt(w)}. ${lab(w.r[S.fuel])}</p></div><span class="tag s${w.r[S.fuel].s}">${ST[w.r[S.fuel].s]}</span>`:`${bird}<div><h2>Nadie avisa de ${FU[S.fuel]} aún</h2><p>${REAL?'No sabemos dónde hay. Si ves una con gasolina, avisa.':'Esto es para practicar. Toca Avisar y prueba.'}</p></div>`)(soon());
+ if(REAL&&!G.length)$('#best').innerHTML=`${bird}<div><h2>${net===false?'Sin conexión':net?'Estamos cargando las gasolineras':'Buscando gasolineras…'}</h2><p>${net===false?'Revisa tu internet.':'Vuelve a entrar en un ratito.'}</p></div>`;
+ else if(!loc())$('#best').innerHTML=`${bird}<div><h2>¿Dónde estás?</h2><p>Toca aquí para ver las gasolineras cercanas.</p></div>`;
+ if(REAL){const a=$('#ir');a.hidden=!b;if(b){a.href=wz(b);a.textContent='Ir con Waze a '+(b.n.length>22?b.n.slice(0,20)+'…':b.n)}$('.demo').textContent=(net?'En vivo':net===0?'Conectando…':'Sin conexión')+' · Mapa © OpenStreetMap'}
+ $('#best').dataset.g=loc()?(b||soon())?.id??'':'';lk=0;put()};
+
+// ---- hojas
+const dlg=$('#dlg'),body=$('#body');let cur=0,pide=null,undo=null,prv='',grupo=[],mf=['E'],q='',view='',tab='c';
+const show=h=>{body.innerHTML=h;if(!dlg.open)dlg.showModal();dlg.scrollTop=0};
+const wa=t=>!REAL?'':`<a class="btn main" target="_blank" rel="noopener" href="https://wa.me/?text=${encodeURIComponent(t)}">Compartir por WhatsApp</a>`;
+const msg=g=>REAL?`${FU[S.fuel]} en ${g.n}, ${g.d?g.d+', ':''}${g.c}: ${lab(g.r[S.fuel])}, avisado ${ago(g.r[S.fuel])} (${seg(g.r[S.fuel])?'confirmado':'por confirmar'}). Cómo llegar: https://www.google.com/maps/search/?api=1&query=${g.la},${g.lo} (visto en Tanqueamos)`:`[Prueba de la app Tanqueamos, dato de ejemplo] ${g.n}, ${g.p}. ${FU[S.fuel]}: ${lab(g.r[S.fuel])}, ${ago(g.r[S.fuel])}.`;
+const donde=g=>(g.d?g.d+'. ':'')+'Cerca de '+g.c;
+const row=g=>{const r=g.r[S.fuel];return`<div class="fila"><button class="st" data-g="${g.id}"><i class="s${r.s}">${ic(r.s)}</i><span><b>${g.n}</b><small>${donde(g)}, a ${kt(g)}</small><small class="es">${r.s=='q'?'Nadie ha avisado':lab(r)+', '+ago(r)}${r.s=='q'?'':'<br>'+estadoAviso(r)}</small></span></button>${REAL?`<a class="wzb" target="_blank" href="${wz(g)}" aria-label="Ir con Waze a ${g.n}">Waze</a>`:''}</div>`};
+const V_={
+ report(){show(`<h2 id="ttl">¿Qué ves en ${at(cur).z}?</h2><div class="tiles">${[...'hfn'].map(s=>`<button class="s${s}${s=='h'?' an':''}" data-say="${s}">${ic(s)}${ST[s]}</button>`).join('')}</div><p>¿Ves el tanquero o está cerrada?</p><div class="tiles mini">${[...'dvx'].map(s=>`<button class="s${s}${s=='x'?' an':''}" data-say="${s}">${ic(s)}${ST[s]}</button>`).join('')}</div><div class="fuels" data-fuels>${fuels()}</div><p>¿Estás en otra gasolinera?</p><div class="chips">${cerca().concat(cerca().includes(at(cur))?[]:at(cur)).map(g=>`<button data-at="${g.id}" aria-pressed="${g.id==cur}">${g.n}<span class="mut">${kt(g)}</span></button>`).join('')}</div>${REAL?'<button class="btn" data-add>Mi gasolinera no aparece</button>':''}`)},
+ add(){show(`<h2 id="ttl">Agrega esta gasolinera</h2><p>Hazlo solo si estás en la gasolinera. Quedará en el lugar donde estás ahora.</p><div class="mf brands" style="grid-template-columns:1fr 1fr">${['Primax','Petroecuador','Terpel','Mobil','Masgas','P&S','Shell','Otra'].map(n=>`<button data-br="${n}">${n}</button>`).join('')}</div><input id="nom" maxlength="50" placeholder="Nombre y calle, ej. Primax Av. Shyris" aria-label="Nombre de la gasolinera" autocomplete="off"><p id="note" role="status"></p><button class="btn main" data-addok>Agregar aquí</button>`)},
+ grupo(){show(`<h2 id="ttl">${grupo.length} gasolineras aquí</h2><p>Toca una para ver si hay y cómo llegar.</p><div id="rows">${[...grupo].sort((a,b)=>hay(b)-hay(a)||km(a)-km(b)).map(row).join('')}</div><button class="btn" data-acerca>Acercar el mapa</button>`)},
+ ciudad(){show(`${S.listo?'':'<p class="paso">Pregunta 1 de 2</p>'}<h2 id="ttl">¿En qué ciudad estás?</h2><button class="btn main go3" data-ciu="Quito">Quito</button>${REAL?`<button class="btn go2" data-gps>${ic('p')}Que lo busque mi celular</button><p id="note" role="status"></p>`:''}<h3>O elige tu provincia</h3><div class="dos">${PROV.map(p=>`<button class="btn" data-prov="${p}">${p}</button>`).join('')}</div>${S.listo?'<button class="btn" data-ec>Ver el mapa de todo el país</button>':''}`)},
+ prov(){show(`<h2 id="ttl">${prv}: ¿qué ciudad?</h2><p>Si no está la tuya, elige la más cercana.</p><div class="dos">${ciudades(prv).map(c=>`<button class="btn go2" data-ciu="${c}">${c}</button>`).join('')}</div><button class="btn" data-open="ciudad">Volver</button>`)},
+ gas(){show(`<p class="paso">Pregunta 2 de 2</p><h2 id="ttl">¿Qué gasolina usas?</h2><div class="dos">${Object.entries(FU).map(([k,n])=>`<button class="btn main go3" data-gas="${k}">${n}</button>`).join('')}</div><p>Después puedes cambiarla cuando quieras.</p>`)},
+ guia(){show(`<h2 id="ttl">Así se usa, es fácil</h2><div class="ej"><b class="ejb bus">${ic('l')}Buscar</b><p><b>¿Necesitas gasolina?</b> Toca Buscar. Salen las gasolineras de ${S.ciu||'tu ciudad'}. Las que sí tienen van primero.</p><b class="ejb bus">Waze</b><p><b>¿Quieres ir?</b> Toca Waze al lado de la gasolinera. Waze te lleva.</p><b class="ejb go">${ic('a')}Avisar</b><p><b>¿Estás en una gasolinera?</b> Toca Avisar y di si hay o no hay. Así ayudas a los demás.</p></div><div class="cols"><span class="sh">Verde: sí hay</span><span class="sf">Amarillo: hay con fila</span><span class="sn">Rojo: no hay</span><span class="sq">Gris: nadie ha avisado</span></div><p>${REAL?'Los avisos son de la gente. Con 2 personas que dicen lo mismo queda confirmado.':'Esta página es solo práctica, con gasolineras inventadas. Las reales están en la app.'}</p><button class="btn main go2" data-ver>Entendido, ver gasolineras</button>`)},
+ admin(){show(`<h2 id="ttl">Cargar gasolineras</h2><p>Solo para quien administra Tanqueamos. Escribe tu código y espera sin cerrar la app.</p><input id="adm" maxlength="20" autocapitalize="characters" placeholder="XXXX-XXXX-XXXX" aria-label="Código de administrador" autocomplete="off"><button class="btn main go2" data-cargar>Cargar gasolineras</button><p id="note" role="status"></p>`)},
+ code(){show(`<h2 id="ttl">Código de ${at(cur).n}</h2><p>Cada gasolinera tiene su propio código. Pídelo a quien administra Tanqueamos.</p><input id="cod" maxlength="12" autocapitalize="characters" placeholder="ABCD-1234" aria-label="Código de la gasolinera" autocomplete="off"><p id="note" role="status"></p><button class="btn main" data-codok>Entrar</button><p>Sin código también puedes avisar como cualquier conductor.</p>`)},
+ wait(){show(`<div class="hero">${bird}<h2 id="ttl" style="padding:0">${waitT}</h2></div>`)},
+ err(){show(`<h2 id="ttl">${errT[0]}</h2><p>${errT[1]}</p><button class="btn main" data-x>Entendido</button>`)},
+ station(){const g=at(cur),r=g.r[S.fuel],fv=S.fav.includes(g.id);show(`<h2 id="ttl">${g.n}</h2>${REAL?`<p class="dir">${ic('p')}<span>${donde(g)}, ${g.p}</span></p>${g.l?`<p>Queda del lado de los carros que van hacia el <b>${g.l}</b>${g.lv>1?'':' (lo dice 1 persona)'}.</p>`:''}`:''}<div class="ban s${r.s}">${ic(r.s)}<b>${r.s=='q'?'Nadie ha avisado':lab(r)}</b><span>${FU[S.fuel]}${r.s=='q'?'':', '+ago(r)}</span></div>${REAL?`<a class="btn main go2" id="wz" target="_blank" href="${wz(g)}">Ir con Waze</a>`:''}<p>A ${kt(g)}${REAL&&!aqui()?' del centro de '+S.ciu:''}. ${estadoAviso(r)}</p>${g.nv?'<p class="pc">Gasolinera nueva: falta que otra persona confirme que está aquí.</p>':''}${r.w?`<p class="duda">Una persona dice: ${ST[r.w].toLowerCase()}. Si estás ahí, ayúdanos a confirmar.</p>`:''}<div class="four">${Object.keys(FU).map(f=>`<div class="s${g.r[f].s}">${FU[f]}<span>${{h:'Sí hay',f:'Con fila',n:'No hay',x:'Cerrada',d:'Descarga',v:'Ya viene',q:'Sin avisos'}[g.r[f].s]}</span></div>`).join('')}</div>${r.s=='q'?`<button class="btn main" data-rep>Sé el primero en avisar</button>`:REAL&&!(gd(g)<=.5)?'<p class="mut">Para confirmar o cambiar este aviso tienes que estar a menos de 500 metros.</p>':`<h3>¿Sigue así la ${FU[S.fuel]}?</h3>`.replace('la Diésel','el Diésel')+`<div class="row"><button class="btn" data-say="${r.s}">Sí, sigue igual</button><button class="btn" data-rep>No, ya cambió</button></div>`}<details><summary>Más opciones</summary><div>${REAL?`<a class="btn" target="_blank" href="${gm(g)}">Ir con Google Maps</a>`:''}<div class="row"><button class="btn" data-fav aria-pressed="${fv}">${ic('s')}${fv?'Guardada':'Guardar'}</button>${REAL?'':`<button class="btn" data-nav>${ic('p')}Cómo llegar</button>`}</div><p id="note" role="status"></p>${r.s=='q'?'':wa(msg(g))}<button class="btn" data-pick="${g.id}">¿Trabajas aquí? Avisa como gasolinera</button>${REAL?`<button class="btn" data-noex>Esta gasolinera no existe</button>`:''}</div></details>`)},
+ pick(){show(`<h2 id="ttl">¿En qué gasolinera trabajas?</h2><p>${REAL?'Entras una sola vez con el código de tu gasolinera.':'En la app real, cada gasolinera entrará con un código para que nadie se haga pasar por ella.'}</p><input id="find" type="search" placeholder="Busca tu gasolinera o ciudad" aria-label="Buscar gasolinera" autocomplete="off"><div class="chips" id="rows"></div>`);$('#find').value=q;rows()},
+ job(){const g=at(S.job);if(!g)return go('pick');cur=g.id;show(`<div><h2 id="ttl">${g.n}</h2><p class="of">${ic('h')}Avisas como gasolinera</p></div><p>¿De qué combustible? Puedes marcar varios.</p><div class="mf">${Object.entries(FU).map(([k,n])=>`<button data-mf="${k}" aria-pressed="${mf.includes(k)}">${n}</button>`).join('')}</div><div class="tiles six">${[['h','Ya llegó'],['d','Está descargando'],['v','Ya viene'],['n','No llegó'],['n','Se acabó'],['f','Hay con fila']].map(([a,t])=>`<button class="s${a}" data-off="${a}" data-m="${t}">${ic(a)}${t}</button>`).join('')}</div><div class="row"><button class="btn" data-off="x" data-m="Cerrada">Cerramos</button><button class="btn" data-asd>Avisar de otra</button></div><button class="btn" data-quit>Ya no trabajo aquí</button>`)},
+ eta(){show(`<h2 id="ttl">¿En cuánto llega el tanquero?</h2><p>Un cálculo aproximado sirve.</p><div class="tiles six">${[[30,'30 min'],[60,'1 hora'],[120,'2 horas'],[0,'No sé']].map(([m,t])=>`<button class="sv" data-eta="${m}">${t}</button>`).join('')}</div><button class="btn" data-backjob>Volver</button>`)},
+ thanks(){const g=at(cur),fs=undo?.fs||[S.fuel],s=g.r[fs[0]].s,off=g.r[fs[0]].o,b=!off&&'nxdv'.includes(s)&&best(g.id);show(`<div class="hero"><svg aria-hidden="true"><use href="#masc"/></svg><h2 id="ttl" style="padding:0">¡Buena, veci!</h2><p>Avisaste en ${g.z}. ${(undo?.st||s)=='x'?'':fs.map(f=>FU[f]).join(', ')+': '}${(undo?.st?ST[undo.st]:lab(g.r[fs[0]])).toLowerCase()}</p><b class="big" style="font-size:26px">+10 puntos</b></div>${off?'':seg(g.r[fs[0]])?'<p class="of">Con tu aviso quedó confirmado.</p>':'<p class="duda">Falta 1 persona más que diga lo mismo para confirmarlo. Compártelo con quien esté cerca.</p>'}${REAL&&!off&&g.lv<2?`<div class="work"><b>Una ayuda: ¿hacia dónde van los carros en el lado de esta gasolinera?</b><div class="dos">${['norte','sur','oriente','occidente'].map(l=>`<button class="btn" data-lado="${l}" style="background:var(--card)">${l[0].toUpperCase()+l.slice(1)}</button>`).join('')}</div></div>`:''}${b?`<button class="btn main" data-g="${b.id}">En ${b.z} sí hay, a ${kt(b)}</button>`:''}${wa(msg(g))}<div class="row"><button class="btn" data-undo>Deshacer</button><button class="btn" data-x>Listo</button></div>`);
+  if(!matchMedia('(prefers-reduced-motion:reduce)').matches)for(let i=0;i<26;i++){const c=document.createElement('i');c.className='cf';c.style.cssText=`background:${['#ff3d81','#3f57ff','#12b5a6','#ffc21a'][i%4]};--a:${Math.random()*340-170}px;--b:${Math.random()*300-170}px`;body.append(c);setTimeout(()=>c.remove(),950)}},
+ list(){show(`<h2 id="ttl">${tab=='p'?'Todo el país':'Gasolineras de '+S.ciu}</h2>${tab=='p'?'':'<button class="btn" data-open="ciudad">Cambiar ciudad</button>'}<input id="find" type="search" placeholder="Escribe el nombre, calle o sector" aria-label="Buscar ciudad, sector o provincia" autocomplete="off"><div class="fuels" data-fuels>${fuels()}</div><div id="rows"></div>`);$('#find').value=q;rows()},
+ where(){show(`<h2 id="ttl">¿Por dónde andas?</h2>${app?`<button class="btn main" data-gps>${ic('p')}Usar mi ubicación</button><p id="note" role="status"></p>`:'<p>En la app de Android puedes usar el GPS.</p>'}<input id="find" type="search" placeholder="Busca tu ciudad o sector" aria-label="Buscar ciudad o sector" autocomplete="off"><div class="chips" id="rows"></div>`);$('#find').value=q;rows()},
+ instalar(){const ios=/iPhone|iPad|iPod/.test(navigator.userAgent)||navigator.platform=='MacIntel'&&navigator.maxTouchPoints>1;show(`<h2 id="ttl">Ponla en tu celular</h2>${dentro?'<p class="duda">Estás dentro de otra app. Primero toca los tres puntos y elige "Abrir en el navegador".</p>':''}${pide?'<p>Se instala en un segundo y no ocupa casi nada.</p><button class="btn main go3" data-instala>Instalar</button>':ios?'<ol class="guia"><li><b>Abre este enlace en Safari</b></li><li><b>Toca Compartir</b>Es el cuadrito con la flecha hacia arriba.</li><li><b>Toca Agregar a inicio</b>Y listo, queda como una app.</li></ol>':'<ol class="guia"><li><b>Abre este enlace en Chrome</b></li><li><b>Toca los tres puntos</b>Están arriba a la derecha.</li><li><b>Toca Agregar a pantalla principal</b>Y listo, queda como una app.</li></ol>'}<button class="btn" data-x>Ahora no</button>`)},
+ me(){const L=[[0,'Novato'],[30,'Buen dato'],[80,'Experto'],[200,'Leyenda']],i=L.findLastIndex(l=>S.pts>=l[0]),nx=L[i+1],R=[['Quito',84],['Guayaquil',71],['Cuenca',58],['Ambato',45],['Manta',37]],cy=S.ciu||'Quito';let m=R.find(r=>r[0]==cy);if(!m)R.push(m=[cy,20]);m[1]+=S.pts/10;R.sort((a,b)=>b[1]-a[1]);
+  show(`<div class="hero"><svg aria-hidden="true"><use href="#masc"/></svg><h2 id="ttl" style="padding:0">${L[i][1]}</h2><p>${S.pts} puntos</p></div>${nx?`<div class="bar"><i style="width:${Math.max(4,(S.pts-L[i][0])/(nx[0]-L[i][0])*100)}%"></i></div><p>Te faltan ${Math.ceil((nx[0]-S.pts)/10)} avisos para ser ${nx[1]}.</p>`:'<p>Llegaste al nivel máximo.</p>'}<button class="btn main" data-compapp>Compartir la app</button>${matchMedia("(display-mode:standalone)").matches||navigator.standalone?"":`<button class="btn" data-open="instalar">Ponla en tu celular</button>`}<button class="btn" data-open="guia">¿Cómo se usa?</button><button class="btn" data-open="ciudad">${ic('p')}Mi ciudad: ${S.ciu||'elegir'}</button><div class="work"><h3>¿Qué manejas?</h3><div class="mf" style="grid-template-columns:1fr 1fr">${['Moto','Auto','Camioneta','Camión o bus'].map(v=>`<button data-veh="${v}" aria-pressed="${S.veh==v}">${v}</button>`).join('')}</div><button class="btn" data-lg aria-pressed="${S.lg}">${S.lg?'Usar letra normal':'Usar letra más grande'}</button></div>${REAL?'':`<div><h3 style="margin-bottom:6px">Ciudades que más avisan hoy</h3>${R.map(r=>`<div class="rk${r===m?' me':''}"><span>${r[0]}</span><div class="bar"><i style="width:${r[1]/R[0][1]*100}%"></i></div><b>${r[1]}</b></div>`).join('')}<p class="mut" style="font-size:14px">Avisos de ejemplo. Los tuyos sí se suman a ${cy}.</p></div>`}<div class="work"><h3>¿Trabajas en una gasolinera?</h3><p class="mut">Avisa cuando el tanquero viene, descarga o ya llegó.</p><button class="btn main" data-work>${at(S.job)?'Avisar en '+at(S.job).z:'Soy despachador'}</button></div><div><h3>Mis gasolineras</h3>${S.fav.filter(at).map(i=>row(at(i))).join('')||'<p class="mut">Toca una en el mapa y dale a Guardar.</p>'}</div>${REAL?'<p class="mut" style="font-size:14px">Privacidad: tu ubicación se usa para mostrarte lo cercano. Al avisar se envía solo para comprobar que estás cerca y no se guarda. No pedimos nombre ni teléfono. La información la da la gente y puede cambiar antes de que llegues. Gasolineras y mapa: colaboradores de OpenStreetMap y usuarios.</p><button class="btn" data-open="admin">Administrador</button>':''}`)}
+};
+const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+const rows=()=>{const f=norm(q.trim()),ok=a=>a.some(t=>norm(t).includes(f)),no='<p class="mut" style="padding:12px 0">No encontramos ese lugar. Prueba con otro nombre.</p>';let h;
+ if(view=='where')h=Object.keys(SEC).filter(n=>ok([n,CT[n],PR[n]])).map(n=>`<button data-sec="${n}" aria-pressed="${n==S.sec}">${n}<span class="mut">${CT[n]==n?PR[n]:CT[n]}</span></button>`).join('');
+ else if(view!='pick'&&tab=='p')h=[...new Set(G.map(g=>g.p))].filter(p=>ok([p])&&(f||p!='Pichincha'||!enQuito())).map(p=>{const l=G.filter(g=>g.p==p),y=l.filter(hay).length,n=REAL?l.filter(vig).length:l.length;return{p,y,n,t:l.length}}).sort((a,b)=>(b.p=='Pichincha')-(a.p=='Pichincha')||!a.n-!b.n||a.y/a.n-b.y/b.n||b.n-a.n).map(o=>`<button class="pv" data-pv="${o.p}"><b>${o.p}</b><span class="mut">${!o.n?'Sin avisos recientes':o.y?`${o.y} de ${o.n} ${REAL?'avisadas ':''}con ${FU[S.fuel]}`:'Sin '+FU[S.fuel]}</span><div class="bar"><i style="width:${o.n?o.y/o.n*100:0}%"></i></div></button>`).join('');
+ else if(view=='pick')h=near().filter(g=>ok([g.z,g.c,g.p])).map(g=>`<button data-pick="${g.id}">${g.n}<span class="mut">${g.p}</span></button>`).join('');
+ else if(tab=='u')h=G.filter(g=>g.r[S.fuel].s!='q'&&ok([g.z,g.c,g.p])).sort((a,b)=>b.r[S.fuel].t-a.r[S.fuel].t).slice(0,60).map(row).join('');
+ else h=near().filter(g=>ok([g.z,g.d||'',g.c,g.p])&&(f||enC(g))).sort((a,b)=>!!(hay(b)&&seg(b.r[S.fuel]))-!!(hay(a)&&seg(a.r[S.fuel]))||hay(b)-hay(a)).slice(0,60).map(row).join('');
+ $('#rows').innerHTML=(REAL&&!G.length&&view!='where'?'<div class="work"><b>La app todavía no tiene gasolineras.</b><button class="btn main go2" data-open="admin">Cargar gasolineras</button><p class="mut">Solo el administrador, con su código.</p></div>':'')+(h||(f?no:`<p class="mut" style="padding:12px 0">${REAL?'Todavía no tenemos gasolineras cargadas en '+S.ciu+'.':'Esta página es solo práctica y aquí no tiene gasolineras.'}</p>`))};
+const go=v=>{view=v;V_[v]()};
+body.addEventListener('input',e=>{if(e.target.id=='find'){q=e.target.value;rows()}});
+$('#close').onclick=()=>dlg.close();dlg.addEventListener('click',e=>{if(e.target===dlg&&e.clientY<dlg.getBoundingClientRect().top)dlg.close()});
+$('#best').addEventListener('click',e=>{if(!loc()){q='';go('where')}else if(!$('#best').dataset.g){q='';tab='c';go('list')}});
+$('#where').onclick=()=>go('me');
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;
+ if(b.classList.contains('pin')&&moved)return;
+ if(d.fuel){S.fuel=d.fuel;save();draw();if(dlg.open)view=='list'?(b.parentNode.innerHTML=fuels(),rows()):go(view)}
+ else if(d.z){V.k*=+d.z;put()}
+ else if('home'in d){if(REAL)ubic(5000).then(()=>{home();draw()},irC);else irC()}
+ else if('ec'in d){toco=true;dlg.close();ecu()}
+ else if('quito'in d){toco=true;irC()}
+ else if(d.cl){if(moved)return;grupo=its[d.cl].g;grupo.length>15?fit(grupo):go('grupo')}
+ else if('acerca'in d){dlg.close();fit(grupo)}
+ else if(d.tab){tab=d.tab;q='';go('list')}
+ else if(d.pv){dlg.close();fit(G.filter(g=>g.p==d.pv))}
+ else if(d.open){if(d.open=='report'){if(at(S.job))return go('job');if(REAL)return abrirAviso();cur=near()[0].id}if(d.open=='list'){q='';tab='c'}go(d.open)}
+ else if(d.at){cur=+d.at;go('report')}
+ else if(d.say){const o=at(cur).r[S.fuel];say(d.say,d.say=='x'||o.s=='x'?Object.keys(FU):[S.fuel],d.say==o.s&&'rep'?{m:o.m,e:o.e}:{})}
+ else if(d.off){if(d.off=='v')go('eta');else say(d.off,d.off=='x'?Object.keys(FU):mf,{o:1,m:d.m})}
+ else if(d.eta)say('v',mf,{o:1,e:+d.eta?Date.now()+d.eta*6e4:0});
+ else if(d.mf){mf=mf.includes(d.mf)?mf.filter(f=>f!=d.mf):[...mf,d.mf];if(!mf.length)mf=[d.mf];go('job')}
+ else if('backjob'in d)go('job');
+ else if('work'in d){q='';go(at(S.job)?'job':'pick')}
+ else if(d.pick&&REAL){cur=+d.pick;go('code')}
+ else if(d.pick){S.job=+d.pick;save();go('job')}
+ else if('quit'in d){S.job=null;S.cod='';save();dlg.close()}
+ else if('asd'in d&&REAL)abrirAviso();
+ else if('asd'in d){cur=near().find(g=>g.id!=S.job).id;go('report')}
+ else if('undo'in d&&REAL){if(!undo)return;const u=undo;undo=null;espera('Deshaciendo…');api('rpc/deshacer',{p_ids:u.ids,p_disp:disp()}).then(()=>{u.g.r=u.old;S.pts=Math.max(0,S.pts-10);save();draw();go(u.v);sync()},()=>{undo=u;fallo('red')})}
+ else if('undo'in d){if(undo){undo.g.r=undo.old;S.rep=undo.rep;S.pts-=10;const v=undo.v;undo=null;save();draw();go(v)}}
+ else if('rep'in d)go('report');
+ else if('x'in d)dlg.close();
+ else if('fav'in d){S.fav=S.fav.includes(cur)?S.fav.filter(i=>i!=cur):[...S.fav,cur];save();go('station')}
+ else if('nav'in d)$('#note').textContent='En la app real aquí se abre Waze o Google Maps con la ruta.';
+ else if('gps'in d){$('#note').textContent='Buscando tu ubicación…';ubic(5000).then(()=>elegir(CT[S.sec]),e=>{const t=$('#note');if(t)t.textContent=e=='fuera'?'Parece que estás fuera de Ecuador. Elige una ciudad.':'No pudimos ver tu ubicación. Revisa el permiso y el GPS, o elige tu ciudad.'})}
+ else if('instala'in d){const p=pide;pide=null;dlg.close();p?.prompt()}
+ else if('compapp'in d){const t='¿Dónde hay gasolina? Mira en Tanqueamos, es gratis y sin instalar: '+location.origin+location.pathname;navigator.share?navigator.share({text:t}).catch(()=>{}):window.open('https://wa.me/?text='+encodeURIComponent(t))}
+ else if('add'in d)go('add');
+ else if(d.prov){prv=d.prov;const c=ciudades(prv);c.length==1?elegir(c[0]):go('prov')}
+ else if(d.ciu)elegir(d.ciu);
+ else if(d.gas){S.fuel=d.gas;S.listo=1;save();draw();go('guia')}
+ else if('ver'in d){q='';tab='c';go('list')}
+ else if(d.lado){const c=b.parentNode;c.innerHTML='<p>Gracias.</p>';api('rpc/decir_lado',{p_est:cur,p_lado:d.lado,p_disp:disp(),p_lat:gps?.[0],p_lon:gps?.[1]}).then(()=>sync(),()=>{})}
+ else if(d.br){$('#nom').value=d.br=='Otra'?'':d.br+' ';$('#nom').focus()}
+ else if('addok'in d){const n=$('#nom').value.trim();if(n.length<3){$('#note').textContent='Escribe el nombre de la gasolinera.';return}espera('Agregando…');ubic(0).then(()=>prec>40?fallo('preciso'):api('rpc/agregar_gasolinera',{p_nombre:n,p_lat:gps[0],p_lon:gps[1],p_disp:disp()}).then(async o=>{if(o.id){if(o.ok)poner({id:o.id,nombre:n,lat:gps[0],lon:gps[1],verificada:false});else if(!at(o.id))await sync();if(!at(o.id))return fallo('datos');cur=+o.id;draw();go('report')}else fallo(o.error)},()=>fallo('red')),()=>fallo('gps'))}
+ else if('cargar'in d)cargar();
+ else if('codok'in d){const c=$('#cod').value.trim();if(!c)return;$('#note').textContent='Revisando…';api('rpc/entrar_gasolinera',{p_est:cur,p_codigo:c,p_disp:disp()}).then(o=>{if(o.ok){S.job=cur;S.cod=c;save();go('job')}else if($('#note'))$('#note').textContent=(E[o.error]||E.datos).join('. ')},()=>{if($('#note'))$('#note').textContent='Sin conexión. Intenta otra vez.'})}
+ else if('noex'in d){api('rpc/no_existe',{p_est:cur,p_disp:disp()}).then(()=>{if($('#note'))$('#note').textContent='Gracias. Si más personas dicen lo mismo, la revisamos.'},()=>{if($('#note'))$('#note').textContent='Sin conexión. Intenta otra vez.'})}
+ else if(d.veh){S.veh=d.veh;S.fuel=d.veh=='Camión o bus'?'D':S.fuel=='D'?'E':S.fuel;save();draw();go('me')}
+ else if('lg'in d){S.lg=!S.lg;document.documentElement.classList.toggle('lg',S.lg);save();go('me')}
+ else if(d.sec){gps=null;S.zona=true;S.sec=d.sec;save();dlg.close();home();draw()}
+ else if(d.g){cur=+d.g;go('station')}
+});
+document.documentElement.classList.toggle('lg',S.lg);
+window.atras=()=>dlg.open?(dlg.close(),true):false;
+window.atras=()=>dlg.open?(dlg.close(),true):false;
+if(REAL){try{const d=JSON.parse(localStorage.getItem(DK)||'null');if(d){ce=d.ce;d.l.forEach(([id,nombre,lat,lon,verificada,direccion,lado,lado_votos])=>poner({id,nombre,lat,lon,verificada,direccion,lado,lado_votos}))}}catch{ce=''}
+ irC();draw();sync();setInterval(()=>{if(!document.hidden)sync()},40000);document.addEventListener('visibilitychange',()=>{if(!document.hidden){sync();if(S.gpsok)ubic(60000).then(draw,()=>{})}});
+ if(S.gpsok)ubic(60000).then(draw,()=>{})}
+else{irC();draw()}setInterval(draw,6e4);addEventListener('beforeinstallprompt',e=>{e.preventDefault();pide=e});navigator.serviceWorker?.register('sw.js').catch(()=>{});window.LISTA=true;if(!S.ciu)go('ciudad');
+dlg.addEventListener('close',()=>{if(!S.ciu){S.ciu='Quito';save();draw()}});
+const hot=window.claude?.hot;hot?.snapshot?.(()=>({v:dlg.open?view:'',cur,q,tab}));
+const back=d=>{if(d?.v&&V_[d.v]&&!['thanks','eta'].includes(d.v)){cur=at(d.cur)?d.cur:0;q=d.q||'';tab=d.tab||'c';go(d.v)}};
+hot?.ready?hot.ready(back):back(hot?.data);
+}
+</script></body></html>
