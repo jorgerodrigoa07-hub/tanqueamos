@@ -1,5 +1,5 @@
 // primero internet; si no hay, lo guardado. Solo archivos de la app, nunca los avisos.
-const C='tanqueamos-4',A=['./','geo.js','icono-192.png','app.webmanifest'];
+const C='tanqueamos-5',A=['./','geo.js','icono-192.png','app.webmanifest'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(C).then(c=>c.addAll(A)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(self.clients.claim()));
 self.addEventListener('fetch',e=>{const u=new URL(e.request.url);if(e.request.method!='GET'||u.origin!=location.origin)return;
