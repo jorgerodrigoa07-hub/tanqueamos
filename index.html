@@ -252,7 +252,7 @@ let toco=false,its=[],lk=0;
 const cluster=()=>{lk=V.k;const b=best(),c=[],R=44/V.k;
  for(const g of G){if(g===b){c.push({x:g.x,y:g.y,g:[g],b:1});continue}const h=c.find(o=>!o.b&&Math.hypot(o.x-g.x,o.y-g.y)<R);h?h.g.push(g):c.push({x:g.x,y:g.y,g:[g]})}
  $('#pins').innerHTML=c.map((o,i)=>{const g=o.g[0],r=g.r[S.fuel];if(o.g.length<2)return`<button class="pin s${r.s}${r.s!='q'&&age(r)>OLD?' old':''}${r.s=='q'?' mudo':seg(r)?'':' np'}${o.b?' best':''}" data-g="${g.id}" aria-label="${g.n}: ${lab(r)}">${ic(r.s)}${V.k>.7||o.b?`<span class="nm">${g.n}</span>`:''}</button>`;
-  o.x=o.g.reduce((a,g)=>a+g.x,0)/o.g.length;o.y=o.g.reduce((a,g)=>a+g.y,0)/o.g.length;const y=o.g.filter(hay).length,sq=!y&&!o.g.some(vig);return`<button class="cl s${sq?'q mudo':!y?'n':o.g.some(g=>hay(g)&&g.r[S.fuel].s=='h')?'h':'f'}${y&&!o.g.some(g=>hay(g)&&seg(g.r[S.fuel]))?' np':''}" data-cl="${i}" aria-label="${y} de ${o.g.length} tienen ${FU[S.fuel]}. Acercar"><span>${ic(sq?'q':!y?'n':o.g.some(g=>hay(g)&&g.r[S.fuel].s=='h')?'h':'f')}</span></button>`}).join('');
+  o.x=o.g.reduce((a,g)=>a+g.x,0)/o.g.length;o.y=o.g.reduce((a,g)=>a+g.y,0)/o.g.length;const y=o.g.filter(hay).length,sq=!y&&!o.g.some(vig),peso='hfdvnx',co=sq?'q':[...peso].find(k=>o.g.some(g=>vig(g)&&g.r[S.fuel].s==k)),nc=!sq&&!o.g.some(g=>vig(g)&&g.r[S.fuel].s==co&&seg(g.r[S.fuel]));return`<button class="cl s${co}${sq?' mudo':nc?' np':''}" data-cl="${i}" aria-label="${y} de ${o.g.length} tienen ${FU[S.fuel]}. Acercar"><span>${ic(co)}</span></button>`}).join('');
  const el=$('#pins').children;its=c.map((o,i)=>Object.assign(o,{el:el[i]}))};
 const hay=g=>'hf'.includes(g.r[S.fuel].s)&&age(g.r[S.fuel])<=OLD;
 const fitK=()=>Math.min(innerWidth/39500,innerHeight*.41/37500);
